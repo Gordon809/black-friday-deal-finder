@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealDrop — Black Friday Deal Finder 2026</title>
+<meta name="description" content="Real Black Friday 2026 deals from Amazon, Best Buy, Dell, Dyson and Walmart — sale price vs usual price, discount %, and an honest verdict on every deal. Prices checked 28 Nov 2026.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <div class="hero-inner">
+    <p class="hero-kicker">BLACK FRIDAY 2026 &middot; LIVE PRICE CHECKS &middot; 28 NOV 2026</p>
+    <h1><span class="grad-pink">DEAL</span><span class="grad-cyan">DROP</span></h1>
+    <p class="hero-sub">Real deals from real stores. Sale price vs usual price, the true
+      discount, and an honest verdict — <strong>new low</strong>, <strong>strong price</strong>
+      or <strong>routine sale</strong> — on every single one.</p>
+    <div class="stats" id="stats" aria-live="polite"></div>
+  </div>
+</header>
+
+<main>
+  <section class="toolbar" aria-label="Find deals">
+    <div class="search-row">
+      <input id="search" type="search" placeholder="Search deals — try “OLED”, “Dyson”, “LEGO”…" autocomplete="off" aria-label="Search deals">
+      <button id="fav-toggle" class="btn fav-btn" type="button" aria-pressed="false">&#9734; Favorites <span id="fav-count">(0)</span></button>
+      <button id="reset" class="btn ghost-btn" type="button">Reset</button>
+    </div>
+    <div class="chips" id="cat-chips" role="group" aria-label="Filter by category"></div>
+    <div class="selects">
+      <label>Store
+        <select id="store-filter" aria-label="Filter by store"></select>
+      </label>
+      <label>Min. discount
+        <select id="discount-filter" aria-label="Filter by minimum discount">
+          <option value="0">Any discount</option>
+          <option value="20">20% off or more</option>
+          <option value="30">30% off or more</option>
+          <option value="40">40% off or more</option>
+          <option value="50">50% off or more</option>
+        </select>
+      </label>
+      <label>Sort by
+        <select id="sort" aria-label="Sort deals">
+          <option value="discount">Biggest discount</option>
+          <option value="savings">Biggest savings ($)</option>
+          <option value="price-asc">Lowest price</option>
+          <option value="price-desc">Highest price</option>
+          <option value="name">Name A–Z</option>
+        </select>
+      </label>
+    </div>
+  </section>
+
+  <p class="result-line" id="result-line" aria-live="polite"></p>
+
+  <section class="grid" id="grid" aria-label="Deals"></section>
+
+  <p class="empty" id="empty" hidden>No deals match. Try clearing the search or lowering the discount filter.</p>
+</main>
+
+<section class="detail" id="detail" hidden aria-label="Deal detail"></section>
+
+<footer class="foot">
+  <h2>How these prices were checked</h2>
+  <p>Every price on this page was read on <strong>28 November 2026</strong> — either on the
+    store's own product page or in a deals source that names the store. Each card shows
+    where it was read and when. Discounts are computed from the two prices shown, so the
+    % always adds up. A <strong>NEW LOW</strong> means the lowest price a source has recorded
+    for that product; <strong>ROUTINE SALE</strong> means the cut is small or the price was
+    already there before Black Friday. Prices move fast on Black Friday — always confirm
+    the price on the store page before you buy.</p>
+  <p>DealDrop is an independent price tracker. Not affiliated with Amazon, Best Buy, Dell,
+    Dyson, Walmart, or any store named here. Product names belong to their owners.</p>
+</footer>
+
+<script src="data.js"></script>
+<script src="favorites.js"></script>
+<script src="filters.js"></script>
+<script src="render.js"></script>
+<script src="detail.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
